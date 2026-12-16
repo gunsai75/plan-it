@@ -1,0 +1,101 @@
+/* ═══════════════════════════════════════════════════════
+   Footer — Hyper-Fluid Dark Cosmic Design
+   ═══════════════════════════════════════════════════════ */
+
+.hf-footer {
+  background: linear-gradient(180deg, transparent 0%, rgba(2, 6, 15, 0.95) 30%);
+  border-top: 1px solid rgba(64, 72, 93, 0.1);
+  padding: 4rem 3rem 2rem;
+  position: relative;
+}
+
+.hf-footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .hf-footer__grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* Brand Column */
+.hf-footer__brand-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #53ddfc;
+  font-family: 'Space Grotesk', sans-serif;
+  margin-bottom: 1rem;
+}
+
+.hf-footer__brand-copy {
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.8rem;
+  color: #475569;
+  letter-spacing: 0.05em;
+}
+
+/* Link Columns */
+.hf-footer__col-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.hf-footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.hf-footer__link {
+  color: #475569;
+  text-decoration: none;
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  transition: color 300ms ease, transform 300ms ease;
+  display: inline-block;
+}
+
+.hf-footer__link:hover {
+  color: #ff86c3;
+  transform: translateX(4px);
+  opacity: 1;
+}
+
+/* ═══════════════════════════════════════════════════════
+   LIGHT THEME — Footer Overrides
+   ═══════════════════════════════════════════════════════ */
+
+.app--light .hf-footer {
+  background: linear-gradient(180deg, transparent 0%, rgba(241, 245, 249, 0.95) 30%);
+  border-color: rgba(0, 0, 0, 0.06);
+}
+
+.app--light .hf-footer__brand-name {
+  color: #4f46e5;
+}
+
+.app--light .hf-footer__brand-copy {
+  color: #94a3b8;
+}
+
+.app--light .hf-footer__col-title {
+  color: #1e1b4b;
+}
+
+.app--light .hf-footer__link {
+  color: #94a3b8;
+}
+
+.app--light .hf-footer__link:hover {
+  color: #4f46e5;
+}
